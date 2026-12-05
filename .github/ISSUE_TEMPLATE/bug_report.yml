@@ -1,0 +1,65 @@
+name: 구단주 핫라인 버그 제보
+description: 요구 판정, 휴대폰 화면, 예산 불이익·감독 내보내기·금고, 설치 문제를 제보합니다.
+title: "[버그] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        게임을 끈 뒤 `게임 폴더\BepInEx\LogOutput.log` 파일을 함께 올려 주시면 원인을 찾기 쉽습니다.
+        GitHub는 첨부하는 순간 공개로 올라갑니다. 로그에는 PC 사용자 이름이 든 폴더 경로가 들어 있을 수 있으니, 로그와 스크린샷을 먼저 확인해 주세요.
+  - type: input
+    id: mod-version
+    attributes:
+      label: 모드 버전
+      description: "예: v0.2.0 (받은 ZIP 이름, 또는 시작하기.txt 첫 줄)"
+    validations:
+      required: true
+  - type: input
+    id: game-version
+    attributes:
+      label: FM27 버전
+      description: 게임 메인 메뉴나 설정에 표시되는 버전. Steam판인지 게임패스판인지도 적어 주세요.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 실행 환경
+      description: Windows 버전, BepInEx 버전(be.숫자), 게임 언어, 사용 중인 스킨, 함께 쓰는 다른 모드
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 어디에서 생긴 문제인가요?
+      options:
+        - 요구가 잘못 판정됨(승점, 출전 시간, 판매 금지 등)
+        - 요구가 오지 않음 / 이상한 요구가 옴
+        - 예산 불이익 · 감독 내보내기 · 구단주 금고
+        - 휴대폰 화면(안 열림, 화면 깨짐, 클릭 안 됨)
+        - 설치 · 설정
+        - 게임이 느려지거나 멈춤
+        - 기타
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: 생긴 일과 기대한 동작
+      description: 게임 안 날짜, 구단, 선수 이름을 같이 적어 주시면 기록에서 찾기 쉽습니다.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 재현 순서
+      description: 문제가 생기기까지 한 조작을 순서대로 적어 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: attachments
+    attributes:
+      label: 스크린샷과 LogOutput.log
+      description: 확인한 스크린샷과 로그 파일을 이 칸에 끌어다 놓아 주세요.
+    validations:
+      required: false
