@@ -118,6 +118,8 @@ GitHub에 올린 파일은 누구나 볼 수 있습니다. 로그에는 PC 사�
 - **지우기 전에:** 금고에 돈이 묶여 있으면 설정 파일에서 `Vault = false`로 바꾸고, 게임에서 그 세이브를 불러와 돈이 돌아온 것을 확인한 뒤 저장하세요. 묶인 채로 모드를 지우면 그 돈은 급료 예산 쪽에(에디터를 쓴 경우 이적 예산에서 빠진 채로) 남습니다.
 - 게임을 끄고 `BepInEx\plugins\Hotline` 폴더를 지웁니다. 기록까지 지우려면 `BepInEx\config\Hotline` 폴더와 `com.hotline.fm27.cfg`도 지웁니다. 게임 세이브 파일은 따로 지울 것이 없습니다.
 
+> ☕ 모드가 마음에 드셨다면 후원해 주세요: [크티](https://ctee.kr/place/motta) · [투네이션](https://toon.at/donate/motta) (후원하지 않아도 모든 기능은 무료입니다)
+
 ## 고지
 
 일부 게임 읽기 코드는 Season Recap KR(MIT)에서 가져왔습니다. 휴대폰 글꼴은 페이퍼로지(SIL Open Font License 1.1)입니다. 자세한 내용은 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
